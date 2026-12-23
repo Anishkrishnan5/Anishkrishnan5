@@ -1,5 +1,5 @@
 ## Hi, I’m Anish.
 
-I like working on search and recommendation systems. One question I keep coming back to is how to improve the results without making people wait longer.
+I’m interested in how search systems balance relevance and speed.
 
-At **Sephora**, I worked on personalized product recommendations, combining keyword and vector search to find products and reranking them for each shopper.
+At **Sephora**, I worked on personalized recommendations by combining keyword and vector search, then reranking the results for each shopper.
