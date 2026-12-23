@@ -1,4 +1,4 @@
-hey, I’m Anish, a student @ uc berkeley studying computer science & data science. 
+hey, i’m Anish, a student at uc berkeley studying computer science & data science. 
 
 prev mle intern @ sephora (summer 2026)
 
