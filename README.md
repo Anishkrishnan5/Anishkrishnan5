@@ -1,5 +1,3 @@
 ## Hi, I’m Anish.
 
-I’m interested in distributed systems and the infrastructure behind search and recommendations.
-
-At **Sephora**, I worked on personalized recommendations, using a shopper’s earlier searches to rerank products for their latest query.
+I’m interested in distributed systems and ML infrastructure. I’m especially curious about how model serving systems schedule requests, handle spikes in traffic, and recover when workers fail.
