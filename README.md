@@ -1,8 +1,5 @@
-## Anish Krishnan
+## Hi, I’m Anish.
 
-I study computer science and data science at **UC Berkeley**. I'm interested in how distributed systems handle failures and how search engines find relevant results quickly.
+I like working on search and recommendation systems. One question I keep coming back to is how to improve the results without making people wait longer.
 
-During my machine learning engineering internship at **Sephora**, I worked on personalized product recommendations. I combined keyword and vector search, reranked the results, and used Redis to cache session data.
-
-**Tools I used at Sephora**  
-`Python` · `FastAPI` · `PostgreSQL` · `pgvector` · `Redis` · `Databricks` · `Docker`
+At **Sephora**, I worked on personalized product recommendations, combining keyword and vector search to find products and reranking them for each shopper.
