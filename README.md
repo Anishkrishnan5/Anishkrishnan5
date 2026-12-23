@@ -1,3 +1,5 @@
-## Hey, I’m Anish.
+hey, I’m Anish, a student @ uc berkeley studying computer science & data science. 
 
-I’m interested in distributed systems, AI infrastructure, and high-performance software.
+prev mle intern @ sephora (summer 2026)
+
+i’m primarly interested in distributed systems, AI infrastructure, and building scalable, high-performance software. 
