@@ -1,5 +1,5 @@
 ## Hi, I’m Anish.
 
-I’m interested in how search systems balance relevance and speed.
+I’m interested in distributed systems and the infrastructure behind search and recommendations.
 
-At **Sephora**, I worked on personalized recommendations by combining keyword and vector search, then reranking the results for each shopper.
+At **Sephora**, I worked on personalized recommendations, using a shopper’s earlier searches to rerank products for their latest query.
